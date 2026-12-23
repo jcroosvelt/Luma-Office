@@ -11,7 +11,8 @@
     "test:ia-longue": "node tests/ai-long.test.mjs",
     "test:apk": "node tests/apk.test.mjs",
     "test:seo": "node tests/seo.test.mjs",
-    "test:langues": "node tests/i18n.test.mjs"
+    "test:langues": "node tests/i18n.test.mjs",
+    "test:securite": "node tests/security.test.mjs"
   },
   "devDependencies": {
     "@electric-sql/pglite": "0.5.16",
